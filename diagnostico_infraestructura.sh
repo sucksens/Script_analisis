@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Script de Diagnóstico Técnico de Infraestructura Legacy (Ubuntu Server 12.04.1)
-# Autor: Sistema de Análisis
+# Autor: José Ernesto Ruiz Valdivia
 # Fecha: $(date +%Y-%m-%d)
 
 set -e

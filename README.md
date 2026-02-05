@@ -95,8 +95,8 @@ $ sudo ./diagnostico_infraestructura.sh
 DIAGNÓSTICO DE INFRAESTRUCTURA
 ======================================
 Host: servidor01
-Fecha: 2024-02-12 14:30:15
---------------------------------------
+Fecha: 2024-02-09 14:30:15
+-------------------------------------
 
 [1/4] Analizando Hardware y Sistema Operativo...
 [2/4] Analizando Capacidad y Rendimiento...

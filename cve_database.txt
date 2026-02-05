@@ -1,0 +1,57 @@
+CVE-2014-6271|bash|ALTO|Actualizar bash a versión parcheada (Shellshock)
+CVE-2016-0777|openssh-server|ALTO|Actualizar OpenSSH a versión >= 7.2p2
+CVE-2014-0160|openssl|ALTO|Actualizar OpenSSL a versión >= 1.0.1g (Heartbleed)
+CVE-2015-0235|glibc|ALTO|Actualizar glibc a versión parcheada (Ghost)
+CVE-2014-3566|openssl|ALTO|Desactivar SSLv3 en todos los servicios (POODLE)
+CVE-2016-5696|kernel|MEDIO|Actualizar kernel y configurar TCP SYN cookies
+CVE-2012-0839|apache2|MEDIO|Actualizar Apache a versión >= 2.2.22
+CVE-2016-6304|openssl|ALTO|Actualizar OpenSSL a versión >= 1.0.1u
+CVE-2015-4000|openssh-server|MEDIO|Actualizar OpenSSH para mitigar Logjam
+CVE-2014-3570|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-3470|openssl|MEDIO|Actualizar OpenSSL
+CVE-2015-1793|openssl|ALTO|Actualizar OpenSSL a versión parcheada
+CVE-2014-0224|openssl|ALTO|Actualizar OpenSSL (ChangeCipherSpec)
+CVE-2014-0195|openssl|MEDIO|Actualizar OpenSSL
+CVE-2010-3864|openssl|MEDIO|Actualizar OpenSSL
+CVE-2015-7547|glibc|ALTO|Actualizar glibc para mitigar getaddrinfo
+CVE-2016-5195|kernel|ALTO|Actualizar kernel (Dirty COW)
+CVE-2016-1234|kernel|MEDIO|Aplicar parches del kernel
+CVE-2016-0778|openssh-server|MEDIO|Actualizar OpenSSH
+CVE-2015-5602|openssh-server|ALTO|Actualizar OpenSSH
+CVE-2015-6565|openssh-server|MEDIO|Actualizar OpenSSH
+CVE-2016-3115|openssh-server|MEDIO|Actualizar OpenSSH
+CVE-2016-0799|openssl|MEDIO|Actualizar OpenSSL
+CVE-2016-0701|openssl|ALTO|Actualizar OpenSSL
+CVE-2016-0705|openssl|MEDIO|Actualizar OpenSSL
+CVE-2016-2105|openssl|MEDIO|Actualizar OpenSSL
+CVE-2016-2106|openssl|MEDIO|Actualizar OpenSSL
+CVE-2016-2107|openssl|ALTO|Actualizar OpenSSL
+CVE-2016-2108|openssl|ALTO|Actualizar OpenSSL
+CVE-2016-2109|openssl|MEDIO|Actualizar OpenSSL
+CVE-2016-2176|openssl|MEDIO|Actualizar OpenSSL
+CVE-2016-2180|openssl|MEDIO|Actualizar OpenSSL
+CVE-2016-2181|openssl|MEDIO|Actualizar OpenSSL
+CVE-2016-2182|openssl|MEDIO|Actualizar OpenSSL
+CVE-2016-2183|openssl|ALTO|Actualizar OpenSSL (DROWN)
+CVE-2014-8172|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-8517|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-3511|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-3512|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-3513|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-3569|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-3568|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-3567|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-3566|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-3509|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-3508|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-3507|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-3506|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-3505|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-0221|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-0201|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-0198|openssl|MEDIO|Actualizar OpenSSL
+CVE-2014-0160|openssl|ALTO|Actualizar OpenSSL (Heartbleed)
+CVE-2014-0076|openssl|MEDIO|Actualizar OpenSSL
+CVE-2013-4353|openssl|MEDIO|Actualizar OpenSSL
+CVE-2013-0169|openssl|MEDIO|Actualizar OpenSSL
+CVE-2013-0166|openssl|MEDIO|Actualizar OpenSSL
